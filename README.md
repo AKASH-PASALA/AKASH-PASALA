@@ -35,7 +35,6 @@ My interests are backend engineering, system design, distributed systems, machin
   <a href="https://github.com/AKASH-PASALA/TrafficSentry"><img src="./assets/trafficsentry.svg" width="49%" alt="TrafficSentry: API rate limiter built with Spring Boot"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/AKASH-PASALA/SHITAL-Q"><img src="./assets/shital-q.svg" width="49%" alt="SHITAL-Q: hybrid quantum-classical cold-chain optimization"></a>
   <a href="https://github.com/AKASH-PASALA/Emergency-Vehicle-Route-Planner"><img src="./assets/route-planner.svg" width="49%" alt="Emergency Vehicle Route Planner using Dijkstra and A*"></a>
 </p>
 
@@ -57,7 +56,7 @@ My interests are backend engineering, system design, distributed systems, machin
   <img src="https://streak-stats.demolab.com?user=AKASH-PASALA&background=080E21&border=223056&ring=3B82F6&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=F1F5FF&sideNums=F1F5FF&sideLabels=A9B7D0&dates=7F90B3&stroke=223056" width="70%" alt="GitHub contribution streak">
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AKASH-PASALA&bg_color=080E21&color=A9B7D0&line=3B82F6&point=22D3EE&area=true&area_color=6D28D9&hide_border=true" width="100%" alt="Contribution activity over the last 31 days">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AKASH-PASALA&bg_color=080E21&color=A9B7D0&line=3B82F6&point=22D3EE&area=true&area_color=6D28D9&hide_border=true" width="100%" alt="Contribution activity over the last 31 days">
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/AKASH-PASALA/AKASH-PASALA/output/snake.svg" width="100%" alt="Animated snake moving through the contribution calendar">
@@ -70,8 +69,8 @@ My interests are backend engineering, system design, distributed systems, machin
 I’m looking for backend and software engineering internships, and I’m glad to talk about APIs, LLM applications or open source.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/akash-pasala-b79978395/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pasalaakash72@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/AKASH-PASALA"><img src="https://img.shields.io/badge/GitHub-111A33?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
